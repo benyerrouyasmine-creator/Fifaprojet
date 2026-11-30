@@ -26,9 +26,9 @@ export const initialPlayers = [
 ];
 
 export const initialMatches = [
-  { id: 1, leagueId: 1, homeClubId: 1, awayClubId: 2, date: "2026-12-04T19:00", homeScore: 2, awayScore: 1, status: "Terminé", stadium: "Etihad Stadium", duration: 90 },
-  { id: 2, leagueId: 2, homeClubId: 3, awayClubId: 4, date: "2026-12-06T20:00", homeScore: 2, awayScore: 2, status: "Terminé", stadium: "Santiago Bernabéu", duration: 90 },
-  { id: 3, leagueId: 3, homeClubId: 5, awayClubId: 6, date: "2026-12-09T18:00", homeScore: null, awayScore: null, status: "À venir", stadium: "Stade Mohammed V", duration: 0 },
-  { id: 4, leagueId: 4, homeClubId: 7, awayClubId: 3, date: "2026-12-12T20:45", homeScore: null, awayScore: null, status: "À venir", stadium: "San Siro", duration: 0 },
-  { id: 5, leagueId: 1, homeClubId: 2, awayClubId: 1, date: "2026-12-15T17:30", homeScore: null, awayScore: null, status: "À venir", stadium: "Emirates Stadium", duration: 0 }
+  { id: 1, leagueId: 1, homeClubId: 1, awayClubId: 2, date: "2026-12-04T19:00", homeScore: 2, awayScore: 1, status: "Terminé", stadium: "Etihad Stadium", duration: 90, homeScorers: [1, 1], awayScorers: [3] },
+  { id: 2, leagueId: 2, homeClubId: 3, awayClubId: 4, date: "2026-12-06T20:00", homeScore: 2, awayScore: 2, status: "Terminé", stadium: "Santiago Bernabéu", duration: 90, homeScorers: [4, 4], awayScorers: [5, 5] },
+  { id: 3, leagueId: 3, homeClubId: 5, awayClubId: 6, date: "2026-12-09T18:00", homeScore: null, awayScore: null, status: "À venir", stadium: "Stade Mohammed V", duration: 0, homeScorers: [], awayScorers: [] },
+  { id: 4, leagueId: 4, homeClubId: 7, awayClubId: 3, date: "2026-12-12T20:45", homeScore: null, awayScore: null, status: "À venir", stadium: "San Siro", duration: 0, homeScorers: [], awayScorers: [] },
+  { id: 5, leagueId: 1, homeClubId: 2, awayClubId: 1, date: "2026-12-15T17:30", homeScore: null, awayScore: null, status: "À venir", stadium: "Emirates Stadium", duration: 0, homeScorers: [], awayScorers: [] }
 ];

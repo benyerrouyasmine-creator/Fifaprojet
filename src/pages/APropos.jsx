@@ -1,0 +1,4 @@
+import React from "react";
+import { ShieldCheck, Trophy, Users, Zap } from "lucide-react";
+import ApiFootballStatus from "../components/ApiFootballStatus";
+export default function APropos(){return <div className="about-page"><div className="eyebrow muted">NOTRE PLATEFORME</div><h1>À propos de <em>FIFA ARENA</em></h1><p className="about-lead">Une plateforme de gestion dédiée à l'univers du football. Centralisez vos championnats, clubs, joueurs et rencontres depuis un espace unique.</p><div className="about-cards">{[[Trophy,"Compétitions","Suivez les championnats et leurs saisons."],[ShieldCheck,"Clubs","Organisez les clubs et leurs effectifs."],[Users,"Joueurs","Consultez les profils et les postes."],[Zap,"Rencontres","Programmez les matchs et gérez les scores."]].map(([I,t,d])=><div className="about-card" key={t}><I/><h3>{t}</h3><p>{d}</p></div>)}</div><ApiFootballStatus/><div className="about-note">FIFA ARENA · FOOTBALL MANAGEMENT · 2026/27</div></div>}
